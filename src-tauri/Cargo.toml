@@ -1,6 +1,6 @@
 [package]
 name = "dsh-desktop"
-version = "0.1.0"
+version = "0.1.1"
 description = "Lightweight Tauri desktop shell for DeepSeek Harness"
 authors = ["DeepSeek Harness Desktop contributors"]
 edition = "2021"
